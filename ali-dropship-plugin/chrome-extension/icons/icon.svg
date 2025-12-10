@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="128" height="128" rx="24" fill="url(#bg)"/>
+  <!-- Shopping bag -->
+  <path d="M40 45 L40 95 Q40 100 45 100 L83 100 Q88 100 88 95 L88 45"
+        fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <!-- Bag handles -->
+  <path d="M50 45 L50 35 Q50 28 64 28 Q78 28 78 35 L78 45"
+        fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <!-- Arrow down (dropship symbol) -->
+  <path d="M64 55 L64 80 M54 70 L64 80 L74 70"
+        fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

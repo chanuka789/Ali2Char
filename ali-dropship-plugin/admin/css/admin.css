@@ -1,0 +1,695 @@
+/**
+ * AliDropship Admin Styles
+ */
+
+/* Loading Screen */
+.ali-dropship-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    color: #666;
+}
+
+.ali-dropship-spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #2271b1;
+    border-radius: 50%;
+    animation: ali-spin 1s linear infinite;
+    margin-bottom: 16px;
+}
+
+@keyframes ali-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Main Container */
+#ali-dropship-admin {
+    margin: 20px 20px 20px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Dashboard Cards */
+.ali-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.ali-stat-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: box-shadow 0.2s ease;
+}
+
+.ali-stat-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.ali-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.ali-stat-icon.blue { background: #e3f2fd; color: #1976d2; }
+.ali-stat-icon.green { background: #e8f5e9; color: #388e3c; }
+.ali-stat-icon.orange { background: #fff3e0; color: #f57c00; }
+.ali-stat-icon.purple { background: #f3e5f5; color: #7b1fa2; }
+.ali-stat-icon.red { background: #ffebee; color: #d32f2f; }
+
+.ali-stat-content h3 {
+    margin: 0 0 4px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1e1e1e;
+}
+
+.ali-stat-content p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Page Header */
+.ali-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.ali-page-header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #1e1e1e;
+}
+
+/* Buttons */
+.ali-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.ali-btn-primary {
+    background: #2271b1;
+    color: #fff;
+}
+
+.ali-btn-primary:hover {
+    background: #135e96;
+    color: #fff;
+}
+
+.ali-btn-secondary {
+    background: #f0f0f1;
+    color: #1e1e1e;
+}
+
+.ali-btn-secondary:hover {
+    background: #e0e0e0;
+}
+
+.ali-btn-success {
+    background: #00a32a;
+    color: #fff;
+}
+
+.ali-btn-success:hover {
+    background: #008a20;
+}
+
+.ali-btn-danger {
+    background: #d63638;
+    color: #fff;
+}
+
+.ali-btn-danger:hover {
+    background: #b32d2e;
+}
+
+.ali-btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.ali-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Cards */
+.ali-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.ali-card-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ali-card-header h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.ali-card-body {
+    padding: 20px;
+}
+
+/* Tables */
+.ali-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ali-table th,
+.ali-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.ali-table th {
+    background: #f9f9f9;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.ali-table tr:hover td {
+    background: #f9f9f9;
+}
+
+.ali-table .ali-product-thumb {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Forms */
+.ali-form-group {
+    margin-bottom: 20px;
+}
+
+.ali-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #1e1e1e;
+}
+
+.ali-form-group input[type="text"],
+.ali-form-group input[type="number"],
+.ali-form-group input[type="url"],
+.ali-form-group input[type="email"],
+.ali-form-group input[type="password"],
+.ali-form-group select,
+.ali-form-group textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px 14px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.ali-form-group input:focus,
+.ali-form-group select:focus,
+.ali-form-group textarea:focus {
+    outline: none;
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.ali-form-group .description {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #666;
+}
+
+.ali-form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.ali-form-row .ali-form-group {
+    flex: 1;
+}
+
+/* Toggle Switch */
+.ali-toggle {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.ali-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.ali-toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.3s;
+    border-radius: 24px;
+}
+
+.ali-toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+.ali-toggle input:checked + .ali-toggle-slider {
+    background-color: #2271b1;
+}
+
+.ali-toggle input:checked + .ali-toggle-slider:before {
+    transform: translateX(20px);
+}
+
+/* Import Box */
+.ali-import-box {
+    background: #f9f9f9;
+    border: 2px dashed #d0d0d0;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.ali-import-box:hover {
+    border-color: #2271b1;
+    background: #f0f7fc;
+}
+
+.ali-import-box.dragging {
+    border-color: #2271b1;
+    background: #e3f2fd;
+}
+
+.ali-import-box textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+/* Product Preview */
+.ali-product-preview {
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.ali-product-preview-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ali-product-preview-info {
+    flex: 1;
+}
+
+.ali-product-preview-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.ali-product-preview-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2271b1;
+    margin-bottom: 12px;
+}
+
+.ali-product-preview-original {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+.ali-product-preview-meta {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Status Badges */
+.ali-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.ali-status-pending { background: #fff3e0; color: #e65100; }
+.ali-status-processing { background: #e3f2fd; color: #1565c0; }
+.ali-status-completed { background: #e8f5e9; color: #2e7d32; }
+.ali-status-failed { background: #ffebee; color: #c62828; }
+.ali-status-synced { background: #e8f5e9; color: #2e7d32; }
+.ali-status-error { background: #ffebee; color: #c62828; }
+
+/* Tabs */
+.ali-tabs {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.ali-tab {
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ali-tab:hover {
+    color: #1e1e1e;
+}
+
+.ali-tab.active {
+    color: #2271b1;
+    border-bottom-color: #2271b1;
+}
+
+/* Progress Bar */
+.ali-progress {
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.ali-progress-bar {
+    height: 100%;
+    background: #2271b1;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+/* Alerts */
+.ali-alert {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ali-alert-success { background: #e8f5e9; color: #2e7d32; }
+.ali-alert-error { background: #ffebee; color: #c62828; }
+.ali-alert-warning { background: #fff3e0; color: #e65100; }
+.ali-alert-info { background: #e3f2fd; color: #1565c0; }
+
+/* Modal */
+.ali-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100000;
+}
+
+.ali-modal {
+    background: #fff;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 90vh;
+    overflow: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.ali-modal-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ali-modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.ali-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    line-height: 1;
+}
+
+.ali-modal-body {
+    padding: 24px;
+}
+
+.ali-modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+/* Pricing Rules */
+.ali-pricing-rule {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ali-pricing-rule-info h4 {
+    margin: 0 0 4px;
+    font-size: 14px;
+}
+
+.ali-pricing-rule-info p {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+}
+
+/* Orders */
+.ali-order-item {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.ali-order-item:last-child {
+    border-bottom: none;
+}
+
+.ali-order-item-image {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.ali-order-item-info {
+    flex: 1;
+}
+
+.ali-order-item-title {
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.ali-order-item-meta {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Settings Sections */
+.ali-settings-section {
+    margin-bottom: 40px;
+}
+
+.ali-settings-section h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Chart Placeholder */
+.ali-chart {
+    height: 300px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+}
+
+/* WooCommerce Integration */
+.ali-dropship-column {
+    width: 100px;
+    text-align: center;
+}
+
+.ali-status-synced .dashicons {
+    color: #46b450;
+}
+
+.ali-status-pending .dashicons {
+    color: #ffb900;
+}
+
+.ali-status-error .dashicons {
+    color: #dc3232;
+}
+
+/* Product Tab in WooCommerce */
+#ali_dropship_product_data {
+    padding: 20px;
+}
+
+#ali_dropship_product_data .options_group {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+#ali_dropship_product_data .options_group:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.ali-sync-status {
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.ali-sync-status-synced {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.ali-sync-status-pending {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.ali-sync-status-error {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .ali-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .ali-page-header {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+
+    .ali-form-row {
+        flex-direction: column;
+    }
+
+    .ali-product-preview {
+        flex-direction: column;
+    }
+
+    .ali-product-preview-image {
+        width: 100%;
+        height: auto;
+    }
+}
